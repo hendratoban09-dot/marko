@@ -1,0 +1,18 @@
+body {margin:0;font-family:Arial;background:#eaf6ff}
+header {background:linear-gradient(90deg,#2e7d32,#f57c00);color:#fff;padding:15px;text-align:center}
+.container {padding:15px;max-width:1200px;margin:auto}
+canvas {border:1px solid #ccc;max-width:100%;touch-action:none;display:block;margin-top:10px}
+.controls {margin-top:10px;display:flex;flex-wrap:wrap;gap:10px}
+.controls button, input, select {padding:8px 12px;font-size:14px}
+.controls button {background:#0288d1;color:#fff;border:none;border-radius:4px;cursor:pointer}
+.controls button:hover {background:#f57c00}
+button.menu-btn {padding:10px 15px;margin:5px;font-size:16px;background:#2e7d32;color:#fff;border:none;border-radius:5px;cursor:pointer}
+button.menu-btn:hover {background:#f57c00}
+.login-page {display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#0288d1,#2e7d32)}
+.login-box {background:#fff;padding:25px;border-radius:10px;width:280px;text-align:center}
+.login-box input {width:100%;padding:10px;margin-top:10px}
+.login-box button {width:100%;padding:10px;margin-top:10px;background:#f57c00;color:#fff;border:none;font-weight:bold}
+.subtitle {margin-top:5px;font-weight:bold;color:#0288d1}
+.error {color:red;margin-top:5px}
+.menu-page {text-align:center;padding:50px;background:#eaf6ff;height:100vh}
+.menu-buttons {display:flex;flex-direction:column;gap:10px;max-width:350px;margin:auto}

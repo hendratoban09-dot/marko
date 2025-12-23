@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Mine Technology – Portal Inspeksi Tambang</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loginPage" class="login-page">
+<div class="login-box">
+<h2>MINE TECHNOLOGY</h2>
+<p class="subtitle">BUMA LATI MINE OPERATION</p>
+<input id="username" placeholder="Username">
+<input id="password" type="password" placeholder="Password">
+<button id="loginBtn">Login</button>
+<div id="errorMsg" class="error"></div>
+</div>
+</div>
+<div id="menuPage" class="menu-page" style="display:none">
+<h2>Pilih Jenis Inspeksi</h2>
+<div class="menu-buttons">
+<button onclick="openInspection('jenjangFront')">Inspeksi Tinggi Jenjang Front</button>
+<button onclick="openInspection('lebarFront')">Inspeksi Lebar Front</button>
+<button onclick="openInspection('jenjangDisposal')">Inspeksi Tinggi Jenjang Disposal</button>
+<button onclick="openInspection('lebarDisposal')">Inspeksi Lebar Disposal</button>
+<button onclick="openInspection('lebarPadDrill')">Inspeksi Lebar Area Pad Drill</button>
+<button onclick="openInspection('tinggiLereng')">Inspeksi Tinggi Lereng Tambang</button>
+<button onclick="openInspection('lebarJalan')">Inspeksi Lebar Jalan Tambang</button>
+</div>
+</div>
+<div id="mainPage" style="display:none">
+<header><h2>Portal Inspeksi Tambang</h2></header>
+<div class="container">
+<input type="file" id="upload" accept="image/*"><br><br>
+<label>Referensi (meter): </label>
+<input type="number" id="refMeter" value="1" step="0.01">
+<select id="orientation">
+<option value="vertical">Vertikal</option>
+<option value="horizontal">Horizontal</option>
+<option value="free">Bebas</option>
+</select>
+<div class="controls">
+<button onclick="setMode('kalibrasi')">Kalibrasi</button>
+<button onclick="setMode('ukur')">Ukur</button>
+<button onclick="resetAll()">Reset Semua</button>
+<button onclick="exportPdf()">Export PDF</button>
+</div>
+<canvas id="canvas"></canvas>
+<p id="info"></p>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
